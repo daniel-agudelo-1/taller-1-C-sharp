@@ -1,0 +1,8 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio14\ejercicio14\bin\Debug\ejercicio14.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio14\ejercicio14\bin\Debug\ejercicio14.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio14\ejercicio14\bin\Debug\ejercicio14.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio14\ejercicio14\obj\Debug\ejercicio14.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio14\ejercicio14\obj\Debug\ejercicio14.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio14\ejercicio14\obj\Debug\ejercicio14.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio14\ejercicio14\obj\Debug\ejercicio14.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio14\ejercicio14\obj\Debug\ejercicio14.exe.config

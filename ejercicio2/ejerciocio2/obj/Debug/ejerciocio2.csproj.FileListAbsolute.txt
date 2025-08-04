@@ -1,0 +1,7 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejerciocio2\ejerciocio2\bin\Debug\ejerciocio2.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejerciocio2\ejerciocio2\bin\Debug\ejerciocio2.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejerciocio2\ejerciocio2\bin\Debug\ejerciocio2.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejerciocio2\ejerciocio2\obj\Debug\ejerciocio2.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejerciocio2\ejerciocio2\obj\Debug\ejerciocio2.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejerciocio2\ejerciocio2\obj\Debug\ejerciocio2.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejerciocio2\ejerciocio2\obj\Debug\ejerciocio2.pdb

@@ -1,0 +1,7 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio10\ejercicio10\obj\Debug\ejercicio10.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio10\ejercicio10\obj\Debug\ejercicio10.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio10\ejercicio10\bin\Debug\ejercicio10.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio10\ejercicio10\bin\Debug\ejercicio10.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio10\ejercicio10\bin\Debug\ejercicio10.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio10\ejercicio10\obj\Debug\ejercicio10.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio10\ejercicio10\obj\Debug\ejercicio10.pdb

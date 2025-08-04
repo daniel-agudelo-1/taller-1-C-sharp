@@ -1,0 +1,8 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio17\ejercicio17\obj\Debug\ejercicio17.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio17\ejercicio17\obj\Debug\ejercicio17.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio17\ejercicio17\bin\Debug\ejercicio17.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio17\ejercicio17\bin\Debug\ejercicio17.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio17\ejercicio17\bin\Debug\ejercicio17.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio17\ejercicio17\obj\Debug\ejercicio17.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio17\ejercicio17\obj\Debug\ejercicio17.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio17\ejercicio17\obj\Debug\ejercicio17.exe.config

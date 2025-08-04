@@ -1,0 +1,7 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio13\ejercicio13\bin\Debug\ejercicio13.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio13\ejercicio13\bin\Debug\ejercicio13.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio13\ejercicio13\bin\Debug\ejercicio13.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio13\ejercicio13\obj\Debug\ejercicio13.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio13\ejercicio13\obj\Debug\ejercicio13.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio13\ejercicio13\obj\Debug\ejercicio13.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio13\ejercicio13\obj\Debug\ejercicio13.pdb

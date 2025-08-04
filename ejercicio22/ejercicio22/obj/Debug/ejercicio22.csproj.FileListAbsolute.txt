@@ -1,0 +1,8 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio22\ejercicio22\obj\Debug\ejercicio22.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio22\ejercicio22\obj\Debug\ejercicio22.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio22\ejercicio22\bin\Debug\ejercicio22.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio22\ejercicio22\bin\Debug\ejercicio22.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio22\ejercicio22\bin\Debug\ejercicio22.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio22\ejercicio22\obj\Debug\ejercicio22.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio22\ejercicio22\obj\Debug\ejercicio22.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio22\ejercicio22\obj\Debug\ejercicio22.exe.config

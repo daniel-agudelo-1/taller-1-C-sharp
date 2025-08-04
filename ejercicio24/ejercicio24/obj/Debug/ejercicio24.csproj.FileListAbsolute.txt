@@ -1,0 +1,7 @@
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio24\ejercicio24\bin\Debug\ejercicio24.exe.config
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio24\ejercicio24\bin\Debug\ejercicio24.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio24\ejercicio24\bin\Debug\ejercicio24.pdb
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio24\ejercicio24\obj\Debug\ejercicio24.csproj.AssemblyReference.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio24\ejercicio24\obj\Debug\ejercicio24.csproj.CoreCompileInputs.cache
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio24\ejercicio24\obj\Debug\ejercicio24.exe
+C:\Users\Cathe\Desktop\4Trimestre\.NET-C#\taller1Algoritmos\ejercicio24\ejercicio24\obj\Debug\ejercicio24.pdb
